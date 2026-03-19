@@ -37,12 +37,46 @@
 
 ---
 
-## 🚀 Quick Start
+## 🚀 Install from GitHub
 
-### Install
+### One-line install (copy + paste)
 ```bash
-bash install.sh
+git clone https://github.com/amzayn/eve-research-supervisor-pro && cd eve-research-supervisor-pro && bash install.sh && mkdir -p ~/.openclaw/workspace/skills/eve-research-supervisor-pro && cp SKILL.md ~/.openclaw/workspace/skills/eve-research-supervisor-pro/SKILL.md && echo "✅ EVE installed!"
 ```
+
+### Step by step
+```bash
+# 1. Download
+git clone https://github.com/amzayn/eve-research-supervisor-pro
+cd eve-research-supervisor-pro
+
+# 2. Install scripts + dependencies
+bash install.sh
+
+# 3. Register skill with OpenClaw
+mkdir -p ~/.openclaw/workspace/skills/eve-research-supervisor-pro
+cp SKILL.md ~/.openclaw/workspace/skills/eve-research-supervisor-pro/SKILL.md
+
+# 4. Talk to your AI
+# "EVE, start research mode"
+```
+
+### Verify installation
+```bash
+ls ~/.openclaw/workspace/research-supervisor-pro/scripts/
+# Should show 18 scripts
+```
+
+### First time setup (optional but recommended)
+```bash
+# Set your thesis context for targeted suggestions
+python3 ~/.openclaw/workspace/research-supervisor-pro/scripts/thesis_context.py init
+
+# Configure your GPU server for monitoring
+python3 ~/.openclaw/workspace/research-supervisor-pro/scripts/server_monitor.py setup
+```
+
+## 🚀 Quick Start
 
 ### First time — set your thesis context
 ```bash
